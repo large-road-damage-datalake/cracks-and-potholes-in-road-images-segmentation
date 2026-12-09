@@ -4,7 +4,7 @@
     "id": "cracks-and-potholes-in-road-images-segmentation",
     "name": "Cracks and Potholes in Road Images",
     "short_name": "cracks-potholes-seg",
-    "description": "Segmentation packaging of Cracks and Potholes in Road Images with multiclass masks for road distress annotation.",
+    "description": "Cracks and Potholes in Road Images is a segmentation dataset of Brazilian federal highway images with masks for road region, cracks, and potholes.",
     "year": 2020
   },
   "project_context": {
