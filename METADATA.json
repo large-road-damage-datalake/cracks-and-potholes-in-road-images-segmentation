@@ -4,7 +4,7 @@
     "id": "cracks-and-potholes-in-road-images-segmentation",
     "name": "Cracks and Potholes in Road Images",
     "short_name": "cracks-potholes-seg",
-    "description": "Cracks and Potholes in Road Images is a segmentation dataset of Brazilian federal highway images with masks for road region, cracks, and potholes.",
+    "description": "Cracks and Potholes in Road Images is a segmentation dataset of Brazilian federal highway images with masks for road region, cracks, and potholes. LRDDB uses the crack and pothole masks; the road-region mask is not part of the class schema.",
     "year": 2020
   },
   "project_context": {
@@ -20,7 +20,7 @@
       "primary_task": "segmentation",
       "task_subtype": "semantic_segmentation"
     },
-    "label_taxonomy_version": "road_damage_v2.1",
+    "label_taxonomy_version": "road_damage_v2.2",
     "segmentation_type": "semantic_segmentation",
     "task_subtype": "semantic_segmentation"
   },
@@ -66,7 +66,7 @@
   "annotation_schema": [
     {
       "type": "segmentation_mask",
-      "description": "Multiclass semantic masks from source defect annotations (0=background, 1=crack, 2=pothole)",
+      "description": "One binary mask per class in the source release (<name>_CRACK.png, <name>_POTHOLE.png); the road-region mask (<name>_LANE.png) is not used",
       "classes": [
         {
           "id": 1,
@@ -74,10 +74,10 @@
           "description": "Cracks and Potholes in Road Images class: crack",
           "color": "#294F71",
           "canonical_name": "crack",
-          "source_labels": [
-            "crack"
-          ],
-          "instances": 164388
+          "instances": 164388,
+          "source_values": [
+            "_CRACK.png"
+          ]
         },
         {
           "id": 2,
@@ -85,16 +85,28 @@
           "description": "Cracks and Potholes in Road Images class: pothole",
           "color": "#529EE2",
           "canonical_name": "pothole",
-          "source_labels": [
-            "pothole"
-          ],
-          "instances": 1475
+          "instances": 1475,
+          "source_values": [
+            "_POTHOLE.png"
+          ]
         }
-      ]
+      ],
+      "label_encoding": {
+        "kind": "mask_file_per_class",
+        "read_as": "grayscale_8bit",
+        "non_class_values": [
+          {
+            "value": 0,
+            "name": "background",
+            "canonical_name": "background"
+          }
+        ],
+        "note": "Each image <name>_RAW.jpg comes with one binary RGB mask per class, <name>_CRACK.png and <name>_POTHOLE.png; pixels that read as 255 belong to the class and 0 is background. The <name>_LANE.png road-region mask is not used."
+      }
     }
   ],
   "class_taxonomy": {
-    "version": "road_damage_v2.1",
+    "version": "road_damage_v2.2",
     "classes": [
       {
         "canonical_name": "crack",
@@ -107,15 +119,14 @@
         "status": "stable",
         "is_damage_target": true,
         "aliases": [
-          "crack",
-          "cracked"
+          "Crack"
         ],
         "source_labels": [
           "crack"
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook",
+        "mapping_type": "exact",
         "mapping_confidence": "high",
         "description": "Linear fracture in the pavement surface. Used when the source does not distinguish crack types."
       },
@@ -130,14 +141,14 @@
         "status": "stable",
         "is_damage_target": true,
         "aliases": [
-          "pothole"
+          "Pothole"
         ],
         "source_labels": [
           "pothole"
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook",
+        "mapping_type": "exact",
         "mapping_confidence": "high",
         "description": "Bowl-shaped hole where pavement material has broken away."
       }
@@ -187,7 +198,7 @@
     "temporal_scope": "Images captured between 2014 and 2017 across federal highways in Esp\u00edrito Santo, Rio Grande do Sul, and the Federal District, Brazil; published 2020"
   },
   "quality_assurance": {
-    "annotation_quality": "Pixel-level masks manually annotated by the dataset authors for road region, crack, and pothole (2,233 of 2,235 images contain crack or pothole foreground annotations)",
+    "annotation_quality": "Pixel-level masks manually annotated by the dataset authors for road region, crack, and pothole; LRDDB counts only crack and pothole (2,233 of 2,235 images contain crack or pothole foreground annotations)",
     "inter_annotator_agreement": "Not reported",
     "review_status": "Published research dataset",
     "data_acquisition_notes": "Images were provided by the Brazilian National Department of Transport Infrastructure (DNIT, Protocol 50650.003556/2017-28) from highway diagnostic vehicle surveys and manually filtered to exclude vehicles, people, and capture artifacts."
@@ -237,7 +248,7 @@
     "pothole",
     "brazil",
     "wide-view",
-    "multiclass-mask"
+    "png-masks"
   ],
   "source_publication": {
     "dataset_doi": "10.17632/t576ydh9v8.4",
