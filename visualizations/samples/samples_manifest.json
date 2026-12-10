@@ -2,7 +2,7 @@
   "samples": [
     {
       "file": "sample_01_c2_crack-pothole.jpg",
-      "source": "D:/PhD/Datasets/segmentation/Cracks-and-Potholes-in-Road-Images/converted/images\\1014729_RS_386_386RS124739_30570.jpg",
+      "source": "1014729_RS_386_386RS124739_30570.jpg",
       "classes": [
         "crack",
         "pothole"
@@ -29,7 +29,7 @@
     },
     {
       "file": "sample_02_c1_crack.jpg",
-      "source": "D:/PhD/Datasets/segmentation/Cracks-and-Potholes-in-Road-Images/converted/images\\917400_RS_290_290RS294095_20451.jpg",
+      "source": "917400_RS_290_290RS294095_20451.jpg",
       "classes": [
         "crack"
       ],
@@ -55,7 +55,7 @@
     },
     {
       "file": "sample_03_c1_crack.jpg",
-      "source": "D:/PhD/Datasets/segmentation/Cracks-and-Potholes-in-Road-Images/converted/images\\1081804_DF_080_080BDF0070_00875.jpg",
+      "source": "1081804_DF_080_080BDF0070_00875.jpg",
       "classes": [
         "crack"
       ],
@@ -81,7 +81,7 @@
     },
     {
       "file": "sample_04_c2_crack-pothole.jpg",
-      "source": "D:/PhD/Datasets/segmentation/Cracks-and-Potholes-in-Road-Images/converted/images\\1025796_RS_386_386RS169832_08721.jpg",
+      "source": "1025796_RS_386_386RS169832_08721.jpg",
       "classes": [
         "crack",
         "pothole"
@@ -108,7 +108,7 @@
     },
     {
       "file": "sample_05_c1_crack.jpg",
-      "source": "D:/PhD/Datasets/segmentation/Cracks-and-Potholes-in-Road-Images/converted/images\\1084274_DF_080_080BDF0090_01373.jpg",
+      "source": "1084274_DF_080_080BDF0090_01373.jpg",
       "classes": [
         "crack"
       ],
@@ -134,7 +134,7 @@
     },
     {
       "file": "sample_06_c1_crack.jpg",
-      "source": "D:/PhD/Datasets/segmentation/Cracks-and-Potholes-in-Road-Images/converted/images\\1084273_DF_080_080BDF0090_01371.jpg",
+      "source": "1084273_DF_080_080BDF0090_01371.jpg",
       "classes": [
         "crack"
       ],
@@ -160,7 +160,7 @@
     },
     {
       "file": "sample_07_c1_crack.jpg",
-      "source": "D:/PhD/Datasets/segmentation/Cracks-and-Potholes-in-Road-Images/converted/images\\1084314_DF_080_080BDF0090_01448.jpg",
+      "source": "1084314_DF_080_080BDF0090_01448.jpg",
       "classes": [
         "crack"
       ],
@@ -186,7 +186,7 @@
     },
     {
       "file": "sample_08_c1_crack.jpg",
-      "source": "D:/PhD/Datasets/segmentation/Cracks-and-Potholes-in-Road-Images/converted/images\\919567_RS_290_290RS294095_31286.jpg",
+      "source": "919567_RS_290_290RS294095_31286.jpg",
       "classes": [
         "crack"
       ],
@@ -212,7 +212,7 @@
     },
     {
       "file": "sample_09_c1_crack.jpg",
-      "source": "D:/PhD/Datasets/segmentation/Cracks-and-Potholes-in-Road-Images/converted/images\\1081577_DF_080_080BDF0070_00457.jpg",
+      "source": "1081577_DF_080_080BDF0070_00457.jpg",
       "classes": [
         "crack"
       ],
@@ -238,7 +238,7 @@
     },
     {
       "file": "sample_10_c1_crack.jpg",
-      "source": "D:/PhD/Datasets/segmentation/Cracks-and-Potholes-in-Road-Images/converted/images\\1084513_DF_080_080BDF0090_01797.jpg",
+      "source": "1084513_DF_080_080BDF0090_01797.jpg",
       "classes": [
         "crack"
       ],
